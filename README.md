@@ -1,5 +1,6 @@
 # Ex. No: 12 – Packet Tracer: Use Ping and Traceroute to Test Network Connectivity
-# Date: ______________________
+# Name : Jehu Phinehas J
+# Reg no : 212224060109
 ________________________________________<br>
 # Objective
 To test and restore IPv4 and IPv6 network connectivity using diagnostic commands (ping and tracert), identify faults, and verify proper routing between end devices in a dual-stack (IPv4 + IPv6) topology.<br>
@@ -17,6 +18,9 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 ↔ R3 with PCs PC1–PC4 connected.)<br>
+<img width="1755" height="957" alt="image" src="https://github.com/user-attachments/assets/999a3326-f4ba-4daf-939e-90d09d7c3347" />
+
+
 ________________________________________<br>
 Addressing Table<br>
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -119,9 +123,19 @@ show ipv6 interface brief	Verify IPv6 interface status<br>
 ________________________________________
 # Output (Attach Screenshots)
 • Command outputs (ipconfig, ipv6config, ping, tracert) for PCs.<br>
+<img width="1756" height="961" alt="image" src="https://github.com/user-attachments/assets/3ef5ff05-8366-438e-8f4d-e6cc33c8d938" />
+<img width="1755" height="932" alt="image" src="https://github.com/user-attachments/assets/9d73f472-007a-4af1-8114-0280bc8312ed" />
+<img width="1760" height="938" alt="image" src="https://github.com/user-attachments/assets/b7a33866-4296-4390-9eda-c74ad79f1a36" />
+
+
 • Router interface and routing tables.<br>
+<img width="1756" height="932" alt="image" src="https://github.com/user-attachments/assets/b55af464-f373-4fcf-b0d6-2be948430ba1" />
+
+
 • Successful ping results after fixes.<br>
+<img width="952" height="847" alt="image" src="https://github.com/user-attachments/assets/1b5b312b-89d7-45c1-9dc0-44cc6b06a992" />
+
+
 ________________________________________<br>
 # Result
 IPv4 and IPv6 connectivity issues were diagnosed and resolved using ping and tracert commands. Routers and PCs achieved full dual-stack communication after correcting configuration errors, confirming network restoration and routing accuracy.<br>
-
